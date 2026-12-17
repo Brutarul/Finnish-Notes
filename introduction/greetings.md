@@ -53,7 +53,8 @@
 >
 > - Hyvää = Good / Well
 > - Kiitos = Thank you
-> - Kuuluu = Is heard / belongs (in this expression, part of asking how someone is)
+> - Kuuluu = Is heard / belongs (in this expression, part of asking how someone
+>   is)
 
 **Example conversation:**
 
@@ -84,4 +85,5 @@ A: Pretty good, thanks!
 > - Tavata = To meet
 > - Tutustua = To get acquainted / get to know someone
 >
-> Both _Kiva tavata_ and _Hauska tutustua_ are natural ways to say "Nice to meet you."
+> Both _Kiva tavata_ and _Hauska tutustua_ are natural ways to say
+> "Nice to meet you."

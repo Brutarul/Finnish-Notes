@@ -1,6 +1,6 @@
-# **Family Members in Finnish (Perheenjäsenet)**
+# Family Members in Finnish (Perheenjäsenet)
 
-## **1. Close Family Members (Läheiset perheenjäsenet)**
+## 1. Close Family Members (Läheiset perheenjäsenet)
 
 | English | Finnish            |
 | ------- | ------------------ |
@@ -10,13 +10,13 @@
 | Brother | veli, velipoika    |
 
 > [!NOTE]
->
-> - Äiti is the most common word for mother.
-> - Isä is the standard word for father. Isi and iskä are more informal and commonly used in everyday speech.
-> - Sisarus means sibling and refers to either a brother or a sister.
-> - Veli is the standard word for brother. Velipoika is also used, but is less common.
+> Äiti is the most common word for mother.\
+> Isä is the standard word for father. Isi and iskä are more informal and
+> commonly used in everyday speech.\
+> Sisarus means sibling and refers to either a brother or a sister.\
+> Veli is the standard word for brother. Velipoika is also used, but is less common.
 
-## **2. Extended Family Members (Sukulaiset)**
+## 2. Extended Family Members (Sukulaiset)
 
 | English     | Finnish                      |
 | ----------- | ---------------------------- |
@@ -32,7 +32,7 @@
 > - Eno refers to your mother's brother.
 > - Täti is used for both your mother's and father's sisters.
 
-## **3. Step and Half-Family Members (Uusperheenjäsenet)**
+## 3. Step and Half-Family Members (Uusperheenjäsenet)
 
 | English                    | Finnish                |
 | -------------------------- | ---------------------- |
@@ -42,24 +42,20 @@
 | Half-brother / Stepbrother | velipuoli              |
 
 > [!NOTE]
->
-> - Finnish uses the same terms for step-siblings and half-siblings in everyday language, although the exact family relationship can be clarified when necessary.
+> Finnish uses the same terms for step-siblings and half-siblings in everyday
+> language, although the exact family relationship can be clarified when necessary.
 
-## **4. Using Family Terms (Perhesanojen käyttäminen)**
+## 4. Using Family Terms (Perhesanojen käyttäminen)
 
 > [!NOTE]
 > **Minulla on** = I have
 >
-> Example:
->
-> I have a father and a sister.
->
-> Minulla on isä ja sisko.
-
-> [!NOTE]
+> Example:\
+> I have a father and a sister -> Minulla on isä ja sisko.\
+> Translation:\
 > **Ja** = And
 
-### **Plural forms**
+### Plural forms
 
 When counting family members, Finnish nouns generally use the partitive plural form.
 
@@ -74,13 +70,13 @@ When counting family members, Finnish nouns generally use the partitive plural f
 
 > [!NOTE]
 >
-> - Finnish uses different noun forms depending on quantity and grammatical case.
-> - After numbers other than one, nouns are generally used in the partitive singular.
-> - Some words change their stem when forming these forms.
+> Finnish uses different noun forms depending on quantity and grammatical case.\
+> After numbers other than one, nouns are generally used in the partitive singular.\
+> Some words change their stem when forming these forms.
 >
 > Examples:
 >
-> - veli → veljeä
-> - sisko → siskoa
-> - äiti → äitiä
-> - isä → isää
+> veli → veljeä\
+> sisko → siskoa\
+> äiti → äitiä\
+> isä → isää

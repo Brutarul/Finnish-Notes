@@ -1,6 +1,6 @@
-# Greetings in Finnish (Tervehdyksiä)
+# **Greetings in Finnish (Tervehdyksiä)**
 
-## 1. Basic Greetings (Perustervehdykset)
+## **1. Basic Greetings (Perustervehdykset)**
 
 | English       | Finnish           | Notes                           |
 | ------------- | ----------------- | ------------------------------- |
@@ -9,13 +9,14 @@
 | Goodbye       | Näkemiin          | More formal                     |
 | See you!      | Nähdään!          | Literally: We'll see each other |
 
-**Notes:**
+> [!NOTE]
+> Moi and Hei are the most common everyday greetings.
+>
+> Moikka and Heippa are commonly used when saying goodbye.
+>
+> Terve can mean both hello and goodbye, depending on context.
 
-- Moi and Hei are the most common everyday greetings.
-- Moikka and Heippa are commonly used when saying goodbye.
-- Terve can mean both hello and goodbye, depending on context.
-
-## 2. Greetings by Time of Day (Vuorokaudenajan tervehdykset)
+## **2. Greetings by Time of Day (Vuorokaudenajan tervehdykset)**
 
 | English      | Finnish       | Notes                               |
 | ------------ | ------------- | ----------------------------------- |
@@ -24,22 +25,21 @@
 | Good evening | Hyvää iltaa!  | Used in the evening                 |
 | Good night   | Hyvää yötä!   | Used when someone is going to sleep |
 
-**Important grammar notes:**
+> [!NOTE]
+> Hyvää is optional in some greetings:
+>
+> - Hyvää huomenta → Huomenta!
+> - Hyvää iltaa → Iltaa!
+> - Hyvää päivää → Päivää!
+>
+> Hyvää yötä is normally used as a complete expression.
+>
+> - Huomenta = Morning
+> - Huomenna = Tomorrow
+>
+> These words sound similar but have different meanings.
 
-- Hyvää is optional in some greetings:
-  - Hyvää huomenta → Huomenta!
-  - Hyvää iltaa → Iltaa!
-  - Hyvää päivää → Päivää!
-- Hyvää yötä is normally used as a complete expression.
-
-**Vocabulary connection:**
-
-- Huomenta = Morning
-- Huomenna = Tomorrow
-
-These words sound similar but have different meanings.
-
-## 3. Asking How Someone Is (Kuulumisten kysyminen)
+## **3. Asking How Someone Is (Kuulumisten kysyminen)**
 
 | English         | Finnish        |
 | --------------- | -------------- |
@@ -49,25 +49,25 @@ These words sound similar but have different meanings.
 | Not bad.        | Ei hassummin.  |
 | Very well!      | Oikein hyvää!  |
 
-**Vocabulary:**
-
-- Hyvää = Good / Well
-- Kiitos = Thank you
-- Kuuluu = Is heard / belongs (in this expression, part of asking how someone is)
+> [!NOTE]
+>
+> - Hyvää = Good / Well
+> - Kiitos = Thank you
+> - Kuuluu = Is heard / belongs (in this expression, part of asking how someone is)
 
 **Example conversation:**
 
-A: Moi! Mitä kuuluu?  
-B: Moi! Kiitos, hyvää. Entä sinulle?  
+A: Moi! Mitä kuuluu?\
+B: Moi! Kiitos, hyvää. Entä sinulle?\
 A: Ihan hyvää, kiitos!
 
-Translation:
+**Translation:**
 
-A: Hi! How are you?  
-B: Hi! Fine, thanks. And you?  
+A: Hi! How are you?\
+B: Hi! Fine, thanks. And you?\
 A: Pretty good, thanks!
 
-## 4. Introducing Yourself (Tutustuminen)
+## **4. Introducing Yourself (Tutustuminen)**
 
 | English           | Finnish               |
 | ----------------- | --------------------- |
@@ -77,11 +77,11 @@ A: Pretty good, thanks!
 | My name is...     | Minun nimeni on...    |
 | I'm...            | Minä olen...          |
 
-**Notes:**
-
-- Kiva = Nice / pleasant
-- Hauska = Fun / nice
-- Tavata = To meet
-- Tutustua = To get acquainted / get to know someone
-
-Both Kiva tavata and Hauska tutustua are natural ways to say "Nice to meet you."
+> [!NOTE]
+>
+> - Kiva = Nice / pleasant
+> - Hauska = Fun / nice
+> - Tavata = To meet
+> - Tutustua = To get acquainted / get to know someone
+>
+> Both _Kiva tavata_ and _Hauska tutustua_ are natural ways to say "Nice to meet you."

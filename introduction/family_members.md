@@ -2,81 +2,90 @@
 
 ## 1. Close Family Members (Läheiset perheenjäsenet)
 
-| English | Finnish            |
-| ------- | ------------------ |
-| Mother  | äiti, äippä, äiskä |
-| Father  | isä, isi, iskä     |
-| Sister  | sisko, sisar       |
-| Brother | veli, velipoika    |
+| English  | Finnish            |
+| -------- | ------------------ |
+| mother   | äiti, äippä, äiskä |
+| father   | isä, isi, iskä     |
+| sister   | sisko, sisar       |
+| brother  | veli, velipoika    |
+| sibling  | sisarus            |
+| parents  | vanhemmat          |
+| child    | lapsi              |
+| daughter | tytär              |
+| son      | poika              |
 
 > [!NOTE]
-> Äiti is the most common word for mother.\
-> Isä is the standard word for father. Isi and iskä are more informal and
-> commonly used in everyday speech.\
-> Sisarus means sibling and refers to either a brother or a sister.\
-> Veli is the standard word for brother. Velipoika is also used, but is less common.
+> **Äiti** and **isä** are the standard words for mother and father.
+> **Äippä**, **äiskä**, **isi** and **iskä** are informal.\
+> **Sisko** is more common in everyday speech than **sisar**.\
+> **Veli** is the standard word for brother. **Velipoika** is less common.
 
 ## 2. Extended Family Members (Sukulaiset)
 
 | English     | Finnish                      |
 | ----------- | ---------------------------- |
-| Grandmother | isoäiti, mummo, mummi, mummu |
-| Grandfather | isoisä, vaari, pappa, ukki   |
-| Aunt        | täti                         |
-| Uncle       | setä, eno                    |
-| Cousin      | serkku                       |
+| grandmother | isoäiti, mummo, mummi, mummu |
+| grandfather | isoisä, vaari, pappa, ukki   |
+| aunt        | täti                         |
+| uncle       | setä, eno                    |
+| cousin      | serkku                       |
 
 > [!NOTE]
 >
-> - Setä refers to your father's brother.
-> - Eno refers to your mother's brother.
-> - Täti is used for both your mother's and father's sisters.
+> - **Setä** is your father's brother.
+> - **Eno** is your mother's brother.
+> - **Täti** is used for both your mother's and father's sisters.
 
 ## 3. Step and Half-Family Members (Uusperheenjäsenet)
 
 | English                    | Finnish                |
 | -------------------------- | ---------------------- |
-| Stepmother                 | äitipuoli              |
-| Stepfather                 | isäpuoli               |
-| Half-sister / Stepsister   | sisarpuoli, siskopuoli |
-| Half-brother / Stepbrother | velipuoli              |
+| stepmother                 | äitipuoli              |
+| stepfather                 | isäpuoli               |
+| half-sister / stepsister   | sisarpuoli, siskopuoli |
+| half-brother / stepbrother | velipuoli              |
 
 > [!NOTE]
-> Finnish uses the same terms for step-siblings and half-siblings in everyday
-> language, although the exact family relationship can be clarified when necessary.
+> **Puoli** means "half". In everyday language, the same words are used for
+> step-siblings and half-siblings.
 
 ## 4. Using Family Terms (Perhesanojen käyttäminen)
 
-> [!NOTE]
-> **Minulla on** = I have
->
-> Example:\
-> I have a father and a sister -> Minulla on isä ja sisko.\
-> Translation:\
-> **Ja** = And
+### Saying what you have
 
-### Plural forms
+**Minulla on** means "I have". In negative sentences, use **minulla ei ole**,
+and the noun takes the partitive.
 
-When counting family members, Finnish nouns generally use the partitive plural form.
+| English                       | Finnish                  |
+| ----------------------------- | ------------------------ |
+| I have a father and a sister. | Minulla on isä ja sisko. |
+| I don't have a brother.       | Minulla ei ole veljeä.   |
+| Do you have siblings?         | Onko sinulla sisaruksia? |
+
+> [!TIP]
+> **Ja** means "and".
+
+### Possessive forms
+
+| English     | Finnish |
+| ----------- | ------- |
+| my mother   | äitini  |
+| your mother | äitisi  |
+| my father   | isäni   |
+| your father | isäsi   |
+
+### Counting family members
+
+After numbers other than one, nouns take the partitive **singular**.
 
 | English          | Finnish                                |
 | ---------------- | -------------------------------------- |
-| Two sisters      | kaksi siskoa                           |
-| Two grandmothers | kaksi mummoa, mummia, mummua, isoäitiä |
-| Two grandfathers | kaksi vaaria, ukkia, pappaa, isoisää   |
-| Three brothers   | kolme veljeä                           |
-| Two fathers      | kaksi isää                             |
-| Two mothers      | kaksi äitiä                            |
+| two sisters      | kaksi siskoa                           |
+| two grandmothers | kaksi mummoa, mummia, mummua, isoäitiä |
+| two grandfathers | kaksi vaaria, ukkia, pappaa, isoisää   |
+| three brothers   | kolme veljeä                           |
+| two fathers      | kaksi isää                             |
+| two mothers      | kaksi äitiä                            |
 
 > [!NOTE]
->
-> Finnish uses different noun forms depending on quantity and grammatical case.\
-> After numbers other than one, nouns are generally used in the partitive singular.\
-> Some words change their stem when forming these forms.
->
-> Examples:
->
-> veli → veljeä\
-> sisko → siskoa\
-> äiti → äitiä\
-> isä → isää
+> Some words change their stem, such as **veli → veljeä**.

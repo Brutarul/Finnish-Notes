@@ -25,14 +25,22 @@ languages are planned.
 
 ## Notes
 
-| Topic                | Level | Link                                                                  |
-| -------------------- | ----- | --------------------------------------------------------------------- |
-| Greetings            | A1    | [greetings](docs/en/a1/vocabulary/conversation/greetings.md)          |
-| Family members       | A1    | [family](docs/en/a1/vocabulary/people/family_members.md)              |
-| Colors               | A1    | [colors](docs/en/a1/vocabulary/basics/colors.md)                      |
-| Numbers              | A1    | [numbers](docs/en/a1/vocabulary/basics/numbers.md)                    |
-| Weekdays and months  | A1    | [weekdays](docs/en/a1/vocabulary/weekdays_months/weekdays_months.md)  |
-| Seasons and holidays | A1    | [seasons](docs/en/a1/vocabulary/seasons_holidays/seasons_holidays.md) |
+<!-- notes:start -->
+
+| Topic                | Level | Link                                                                               |
+| -------------------- | ----- | ---------------------------------------------------------------------------------- |
+| Basic Conversation   | A1    | [basic conversation](docs/en/a1/vocabulary/conversation/basic.md)                  |
+| Colors               | A1    | [colors](docs/en/a1/vocabulary/basics/colors.md)                                   |
+| Drinks               | A1    | [drinks](docs/en/a1/vocabulary/food/drinks.md)                                     |
+| Family Members       | A1    | [family members](docs/en/a1/vocabulary/people/family_members.md)                   |
+| Food                 | A1    | [food](docs/en/a1/vocabulary/food/food.md)                                         |
+| Greetings            | A1    | [greetings](docs/en/a1/vocabulary/conversation/greetings.md)                       |
+| In the Restaurant    | A1    | [in the restaurant](docs/en/a1/vocabulary/conversation/restaurant.md)              |
+| Numbers              | A1    | [numbers](docs/en/a1/vocabulary/basics/numbers.md)                                 |
+| Seasons and Holidays | A1    | [seasons and holidays](docs/en/a1/vocabulary/seasons_holidays/seasons_holidays.md) |
+| Weekdays and Months  | A1    | [weekdays and months](docs/en/a1/vocabulary/weekdays_months/weekdays_months.md)    |
+
+<!-- notes:end -->
 
 > [!NOTE]
 > This table grows with the repository. New topics are added as they are

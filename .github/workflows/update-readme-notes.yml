@@ -1,0 +1,37 @@
+name: Update notes table
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "docs/en/**/*.md"
+      - "Readme.md"
+      - "scripts/update_readme_notes.py"
+      - ".github/workflows/update-readme-notes.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-notes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update Notes table in Readme.md
+        run: python3 scripts/update_readme_notes.py
+
+      - name: Commit and push changes
+        run: |
+          if git diff --quiet -- Readme.md; then
+            echo "Readme.md is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Readme.md
+          git commit -m "docs: Updated notes table in Readme"
+          git push

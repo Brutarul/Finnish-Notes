@@ -20,8 +20,8 @@
 
 ### On a certain weekday
 
-Add **-na** to the weekday to say that something happens on that day. The
-ending is the same for all weekdays.
+Add **-na** to the weekday to say that something happens on that day. The ending
+is the same for all weekdays.
 
 | English      | Finnish       |
 | ------------ | ------------- |
@@ -34,8 +34,8 @@ ending is the same for all weekdays.
 | on Sunday    | sunnuntaina   |
 
 > [!TIP]
-> **Keskiviikko** literally means "middle of the week" (**keski** = middle,
-> **viikko** = week).
+> **Keskiviikko** literally means "middle of the week" (**keski** =
+> middle, **viikko** = week).
 
 ## 2. Months (Kuukaudet)
 
@@ -87,8 +87,8 @@ Add **-ssa** to the month to say that something happens in that month.
 | yesterday | eilen       |
 
 > [!NOTE]
-> **Huomenna** (tomorrow) sounds similar to **huomenta** (good morning), but
-> they are different words.
+> **Huomenna** (tomorrow) sounds similar to **huomenta** (good morning),
+> but they are different words.
 
 ## 4. Useful Phrases (Hyödyllisiä lauseita)
 

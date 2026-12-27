@@ -32,8 +32,8 @@ front of the color, forming one word.
 | dark green  | tummanvihreä            |
 
 > [!NOTE]
-> **Vaaleanpunainen** literally means "light red", but it is the normal word
-> for pink.
+> **Vaaleanpunainen** literally means "light red", but it is the normal
+> word for pink.
 
 ## 3. Colors in Sentences (Värit lauseissa)
 
@@ -50,8 +50,8 @@ The color comes before the noun, as in English.
 | a purple toy | liila lelu      |
 
 > [!NOTE]
-> Finnish has no articles like the English "a", "an" or "the".
-> **Liila** is another common word for purple, alongside **violetti**.
+> Finnish has no articles like the English "a", "an" or "the". **Liila**
+> is another common word for purple, alongside **violetti**.
 
 ### Full sentences
 

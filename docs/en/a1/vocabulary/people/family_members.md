@@ -46,8 +46,8 @@
 | half-brother / stepbrother | velipuoli              |
 
 > [!NOTE]
-> **Puoli** means "half". In everyday language, the same words are used for
-> step-siblings and half-siblings.
+> **Puoli** means "half". In everyday language, the same words are used
+> for step-siblings and half-siblings.
 
 ## 4. Using Family Terms (Perhesanojen käyttäminen)
 

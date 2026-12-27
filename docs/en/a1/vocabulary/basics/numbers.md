@@ -35,8 +35,8 @@ counting, saying phone numbers or reading out numbers one by one.
 | 10     | kymmenen  | kymppi     |                           |
 
 > [!NOTE]
-> The short forms are only used when counting fast. In writing and in formal
-> speech, use the full forms.
+> The short forms are only used when counting fast. In writing and in
+> formal speech, use the full forms.
 
 ## 2. Numbers from 11 to 20
 
@@ -56,6 +56,7 @@ counting, saying phone numbers or reading out numbers one by one.
 > [!TIP]
 > The numbers from 11 to 19 are the numbers from 1 to 9 plus the ending
 > **-toista**. For example, **kolme** + **toista** = **kolmetoista**.
+
 > [!NOTE]
 > Some numbers change their stem when the ending is added, such as
 > **seitsemän → seitsemäntoista**, **kahdeksan → kahdeksantoista** and
@@ -93,8 +94,8 @@ Put the tens first and the ones after, as one word.
 | ninety-nine  | yhdeksänkymmentäyhdeksän |
 
 > [!NOTE]
-> Big numbers follow the same principle as in English, but Finnish writes
-> them as one word, with no dash and no space between the parts.
+> Big numbers follow the same principle as in English, but Finnish
+> writes them as one word, with no dash and no space between the parts.
 
 ## 4. Big Numbers (Isot luvut)
 
@@ -108,8 +109,8 @@ Put the tens first and the ones after, as one word.
 | a million         | miljoona     |
 
 > [!NOTE]
-> **Sata** and **tuhat** are used on their own for "a hundred" and
-> "a thousand". Finnish has no word for "a" in front of them.
+> **Sata** and **tuhat** are used on their own for "a hundred" and "a
+> thousand". Finnish has no word for "a" in front of them.
 
 ## 5. Numbers in Sentences (Numerot lauseissa)
 
@@ -126,6 +127,6 @@ in the family members notes.
 | How much is it?    | Paljonko se maksaa?  |
 
 > [!NOTE]
-> The number **yksi** (one) is followed by the basic form of the noun. All
-> other numbers are followed by the partitive singular: **kaksi kissaa**,
+> The number **yksi** (one) is followed by the basic form of the noun.
+> All other numbers are followed by the partitive singular: **kaksi kissaa**,
 > **kolme kissaa**.

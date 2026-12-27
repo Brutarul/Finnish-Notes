@@ -26,7 +26,8 @@ season.
 | in winter | talvella |
 
 > [!NOTE]
-> Finnish does not use a preposition like "in". It uses a suffix instead.
+> Finnish does not use a preposition like "in". It uses a suffix
+> instead.
 >
 > Some words change their stem when the suffix is added: **kevät** becomes
 > **keväällä**, and **talvi** becomes **talvella**.
@@ -47,8 +48,8 @@ Use **ensi** for "next" and **viime** for "last", and add the ending **-nä** or
 | winter  | ensi talvena | viime talvena |
 
 > [!NOTE]
-> **Ensi** and **viime** alone are not enough. The season must also get the
-> ending **-nä** or **-na**.
+> **Ensi** and **viime** alone are not enough. The season must also get
+> the ending **-nä** or **-na**.
 >
 > Again, **talvena** ends in **-na** because of vowel harmony.
 
@@ -79,8 +80,8 @@ Use **ensi** for "next" and **viime** for "last", and add the ending **-nä** or
 
 ### Eve of a holiday
 
-The word **aatto** means "eve". In Finland, the eve is often the most
-important day of the holiday.
+The word **aatto** means "eve". In Finland, the eve is often the most important
+day of the holiday.
 
 | English        | Finnish          |
 | -------------- | ---------------- |
@@ -90,8 +91,8 @@ important day of the holiday.
 | New Year's Eve | uudenvuodenaatto |
 
 > [!TIP]
-> **Jouluaatto** (24 December) is the main day of Christmas in Finland, not
-> Christmas Day.
+> **Jouluaatto** (24 December) is the main day of Christmas in Finland,
+> not Christmas Day.
 
 ### Holiday traditions
 
@@ -118,5 +119,5 @@ important day of the holiday.
 | Happy Independence Day! | Hyvää itsenäisyyspäivää! |
 
 > [!NOTE]
-> **Hyvää** means "good" and is used in most greetings. For **vappu**, people
-> say **hauskaa** ("fun") instead.
+> **Hyvää** means "good" and is used in most greetings. For **vappu**,
+> people say **hauskaa** ("fun") instead.

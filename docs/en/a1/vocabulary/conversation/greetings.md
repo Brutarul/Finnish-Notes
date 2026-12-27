@@ -25,7 +25,8 @@
 | good night   | hyvää yötä     | öitä       | before sleeping      |
 
 > [!TIP]
-> Don't mix up **huomenta** (morning greeting) and **huomenna** (tomorrow).
+> Don't mix up **huomenta** (morning greeting) and **huomenna**
+> (tomorrow).
 
 ## 3. Asking How Someone Is (Kuulumisten kysyminen)
 
@@ -52,8 +53,8 @@
 | Nice to meet you. | Hauska tutustua.      | Kiva tavata.      |
 
 > [!NOTE]
-> Both phrases for "Nice to meet you" are natural. **Hauska tutustua** is the
-> more traditional one.
+> Both phrases for "Nice to meet you" are natural. **Hauska tutustua**
+> is the more traditional one.
 
 ## 5. Example Conversation (Esimerkkikeskustelu)
 

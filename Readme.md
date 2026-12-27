@@ -9,13 +9,13 @@ material along the way. When I started, I could not find one centralized place
 to learn Finnish from Nothing to B2, so I am building one.
 
 The notes are written to be useful for other learners too. Over time, this
-repository will grow with more notes and videos, and eventually it will become
-a website, so that everyone has one central resource for learning Finnish.
+repository will grow with more notes and videos, and eventually it will become a
+website, so that everyone has one central resource for learning Finnish.
 
 ## Languages
 
-The notes are currently written in Finnish and English. Translations into
-other languages are planned.
+The notes are currently written in Finnish and English. Translations into other
+languages are planned.
 
 | Language | Status  |
 | -------- | ------- |
@@ -25,14 +25,14 @@ other languages are planned.
 
 ## Notes
 
-| Topic                | Level | Link                                                       |
-| -------------------- | ----- | ---------------------------------------------------------- |
-| Greetings            | A1    | [greetings](vocabulary/conversation/greetings.md)          |
-| Family members       | A1    | [family](vocabulary/people/family_members.md)              |
-| Colors               | A1    | [colors](vocabulary/basics/colors.md)                      |
-| Numbers              | A1    | [numbers](vocabulary/basics/numbers.md)                    |
-| Weekdays and months  | A1    | [weekdays](vocabulary/weekdays_months/weekdays_months.md)  |
-| Seasons and holidays | A1    | [seasons](vocabulary/seasons_holidays/seasons_holidays.md) |
+| Topic                | Level | Link                                                                  |
+| -------------------- | ----- | --------------------------------------------------------------------- |
+| Greetings            | A1    | [greetings](docs/en/a1/vocabulary/conversation/greetings.md)          |
+| Family members       | A1    | [family](docs/en/a1/vocabulary/people/family_members.md)              |
+| Colors               | A1    | [colors](docs/en/a1/vocabulary/basics/colors.md)                      |
+| Numbers              | A1    | [numbers](docs/en/a1/vocabulary/basics/numbers.md)                    |
+| Weekdays and months  | A1    | [weekdays](docs/en/a1/vocabulary/weekdays_months/weekdays_months.md)  |
+| Seasons and holidays | A1    | [seasons](docs/en/a1/vocabulary/seasons_holidays/seasons_holidays.md) |
 
 > [!NOTE]
 > This table grows with the repository. New topics are added as they are
@@ -67,9 +67,9 @@ material.
 
 ## Contributing
 
-At the moment, contributions cannot be accepted. In the future, I plan to
-write a contribution guide, so that others can add their own resources and
-help improve the notes.
+At the moment, contributions cannot be accepted. In the future, I plan to write
+a contribution guide, so that others can add their own resources and help
+improve the notes.
 
 ## Disclaimer
 

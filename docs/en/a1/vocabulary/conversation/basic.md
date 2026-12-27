@@ -14,8 +14,8 @@
 | B       | I am 19.           | Olen yhdeksäntoista.     |
 
 > [!NOTE]
-> In Finnish, you can leave out the word **vuotta** ("years") and just say the
-> number: **Olen kolmekymmentäkuusi**. The longer form is **Olen
+> In Finnish, you can leave out the word **vuotta** ("years") and just
+> say the number: **Olen kolmekymmentäkuusi**. The longer form is **Olen
 > kolmekymmentäkuusi vuotta vanha**.
 
 ## 2. Asking About Interests (Harrastukset ja mieltymykset)
@@ -28,8 +28,8 @@
 | B       | I like rock.                    | Pidän rokista.                |
 
 > [!NOTE]
-> **Lempi-** at the start of a word means "favorite". It can be attached to
-> many nouns, for example **lempiruoka** (favorite food) and **lempiväri**
+> **Lempi-** at the start of a word means "favorite". It can be attached
+> to many nouns, for example **lempiruoka** (favorite food) and **lempiväri**
 > (favorite color).
 >
 > The verb **pitää** ("to like") is followed by the **-sta / -stä** ending:
@@ -60,12 +60,12 @@ Finnish uses endings instead of prepositions like "in" and "from".
 | Helsinki | Helsingissä      | Helsingistä        |
 
 > [!NOTE]
-> Finnish has no preposition for "in" or "from". It uses the endings **-ssa**
-> and **-sta** instead. The endings follow vowel harmony, so words with **ä**,
-> **ö** or **y** take **-ssä** and **-stä**, like **Helsingissä**.
+> Finnish has no preposition for "in" or "from". It uses the endings
+> **-ssa** and **-sta** instead. The endings follow vowel harmony, so words with
+> **ä**, **ö** or **y** take **-ssä** and **-stä**, like **Helsingissä**.
 >
-> Some words change their stem, such as **Suomi → Suomessa** and
-> **Helsinki → Helsingissä**.
+> Some words change their stem, such as **Suomi → Suomessa** and **Helsinki →
+> Helsingissä**.
 
 ## 4. Languages (Kielet)
 
@@ -76,5 +76,5 @@ Finnish uses endings instead of prepositions like "in" and "from".
 | I am learning Finnish.    | Opiskelen suomea.   |
 
 > [!TIP]
-> The language after **puhua** (to speak) and **opiskella** (to study) takes
-> the partitive: **suomi → suomea**.
+> The language after **puhua** (to speak) and **opiskella** (to study)
+> takes the partitive: **suomi → suomea**.
